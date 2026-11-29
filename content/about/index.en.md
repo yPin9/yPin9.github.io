@@ -36,6 +36,8 @@ Writeups are in Chinese.
 | CVE | Project | Type |
 |-----|---------|------|
 | [CVE-2026-68906](https://www.cve.org/CVERecord?id=CVE-2026-68906) | libIEC61850 | Out-of-bounds read / infinite loop |
+| [CVE-2026-67451](https://github.com/LibreDWG/libredwg/security/advisories/GHSA-9g8v-9575-xgrf) | LibreDWG | Out-of-bounds read (info leak) |
+| [CVE-2026-63474](https://github.com/LibreDWG/libredwg/security/advisories/GHSA-qg2f-8389-w95j) | LibreDWG | Heap-buffer-overflow write |
 
 ## Talks & Teaching
 
