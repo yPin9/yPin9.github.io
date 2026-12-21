@@ -38,7 +38,7 @@ googleAnalytics = ""
   posts = ":slug/"
 
 [params.share]
-  enabled = "false"
+  enabled = false
 
 [[params.social]]
   url = "about"
