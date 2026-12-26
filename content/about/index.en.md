@@ -8,9 +8,9 @@ menu = "main"
 
 You don't know me, and neither do I.
 
-So I started writing, to keep a record of myself. Strictly speaking, I type on a keyboard, which also happens to be how I make a living.
+I mean that literally. So I started writing, to keep a record of myself. Strictly speaking, I type on a keyboard, which also happens to be how I make a living.
 
-These words are all me, but not all of me.
+Of course, these words are all me, but not all of me.
 
 As for how it turns out, we'll see.
 
