@@ -122,35 +122,85 @@ figure:target {
     100% { box-shadow: 0 0 0 0 rgba(161, 75, 123, 0);      }
 }
 
-.sidenote {
-    margin: 1.25rem 0;
-    padding: 0.9rem 1rem;
-    border-left: 3px solid #cabda5;
-    background-color: #f7f1e7;
-    color: #5f4a31;
-    font-size: 0.92rem;
+/* ===== Sidenotes（旁註，用法見 layouts/shortcodes/sidenote.html） =====
+   寬螢幕：註解放在內文右側留白；窄螢幕：點編號在文中展開 */
+.post-content { counter-reset: sidenote; }
+.sidenote { counter-increment: sidenote; }
+
+.sidenote-ref {
+    cursor: pointer;
+    color: #a14b7b;
+}
+.sidenote-ref::after {
+    content: counter(sidenote);
+    position: relative;
+    top: -0.5em;
+    margin: 0 0.1em;
+    font-size: 0.7em;
+    font-weight: 600;
+    line-height: 0;
+}
+.sidenote-ref:hover { color: #760411; }
+
+.sidenote-toggle { display: none; }
+
+.sidenote-text {
+    display: none;
+    text-indent: 0;
+    font-style: normal;
+    font-size: 0.85rem;
     line-height: 1.6;
+    color: #6e5631;
+}
+.sidenote-text::before {
+    content: counter(sidenote) ". ";
+    color: #a14b7b;
+    font-weight: 600;
+}
+.sidenote-text p { margin: 0 !important; text-indent: 0 !important; }
+
+/* 窄螢幕：點編號展開 */
+.sidenote-toggle:checked + .sidenote-text {
+    display: block;
+    clear: both;
+    margin: 0.6rem 0;
+    padding: 0.6rem 0.9rem;
+    border-left: 2px solid #cabda5;
+    background-color: rgba(139, 106, 62, 0.08);
 }
 
-.sidenote-title {
-    margin: 0 0 0.45rem 0 !important;
-    color: #760411;
-    font-size: 0.72rem;
-    font-weight: 700;
-    letter-spacing: 0.08em;
-    text-transform: uppercase;
-}
-
-.sidenote-body > :last-child {
-    margin-bottom: 0 !important;
-}
-
-@media screen and (min-width: 900px) {
-    .sidenote {
+/* 寬螢幕：放在右側留白（內文欄 924px，右邊要有 ~240px） */
+@media screen and (min-width: 1400px) {
+    .sidenote-ref { cursor: default; }
+    .sidenote-text,
+    .sidenote-toggle:checked + .sidenote-text {
+        display: block;
         float: right;
         clear: right;
-        width: 14rem;
-        margin: 0.35rem -16.5rem 1.25rem 1.5rem;
+        width: 200px;
+        margin: 0.25rem -232px 0.8rem 0;
+        padding: 0 0 0 0.75rem;
+        border-left: 1px solid #cabda5;
+        background: none;
+        transition: color 0.15s ease, border-color 0.15s ease;
+    }
+    .sidenote-ref:hover ~ .sidenote-text {
+        color: #3b2f1f;
+        border-left-color: #a14b7b;
+    }
+}
+
+/* 放在右側留白的圖（規則同 sidenote）：<figure class="margin-figure"> */
+.margin-figure {
+    max-width: 250px;
+    margin: 1rem auto 1.5rem;
+}
+@media screen and (min-width: 1400px) {
+    .margin-figure {
+        float: right;
+        clear: right;
+        width: 200px;
+        margin: 0.35rem -232px 1rem 0;
     }
 }
 

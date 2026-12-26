@@ -6,7 +6,7 @@ tags: notes
 
 ---
 
-<figure id="fig1" style="float: right; clear: right; width: 250px; margin: 0.35rem -15rem 1rem 1.5rem;">
+<figure id="fig1" class="margin-figure">
   <img src="math_book.jpg" alt="用數學的語言看世界" style="width: 100%; display: block;">
   <figcaption style="margin-top: 0.4em; font-size: 0.85em; color: #6e5631; text-align: center; font-style: italic;">
     1.　用數學的語言看世界 & 數學大觀念 
