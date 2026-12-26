@@ -6,7 +6,13 @@ menu = "main"
 
 ---
 
-I studied EE in undergrad and still can't do Fourier; now I'm a master's student in cybersecurity whose passwords are all 123. I can do a bit of programming, a bit of CTF, and occasionally go to bed on time.
+You don't know me, and neither do I.
+
+So I started writing, to keep a record of myself. Strictly speaking, I type on a keyboard, which also happens to be how I make a living.
+
+These words are all me, but not all of me.
+
+As for how it turns out, we'll see.
 
 ---
  
